@@ -1,2 +1,2 @@
 # orion-tv-legal
-Servicevoorwaarden en privacybeleid voor  Orion TV.
+Servicevoorwaarden en privacybeleid voor  OrionView TV.
